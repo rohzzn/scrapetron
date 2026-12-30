@@ -1,4 +1,7 @@
 # Scrapetron
+
+<a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a>
+
 Scrapetron is a Python package for web scraping that provides a simple and intuitive API for extracting data from websites. With Scrapetron, you can easily scrape web pages and extract information such as text, images, links, and more.
 
 ## Installation
